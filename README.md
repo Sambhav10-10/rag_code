@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/Sambhav10-10/LeetCode/tree/master/0128-longest-consecutive-sequence) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Sambhav10-10/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/Sambhav10-10/LeetCode/tree/master/0169-majority-element) |
+| [0204-count-primes](https://github.com/Sambhav10-10/LeetCode/tree/master/0204-count-primes) |
 | [0217-contains-duplicate](https://github.com/Sambhav10-10/LeetCode/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/Sambhav10-10/LeetCode/tree/master/0238-product-of-array-except-self) |
 | [0324-wiggle-sort-ii](https://github.com/Sambhav10-10/LeetCode/tree/master/0324-wiggle-sort-ii) |
@@ -207,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/Sambhav10-10/LeetCode/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/Sambhav10-10/LeetCode/tree/master/0258-add-digits) |
 | [0292-nim-game](https://github.com/Sambhav10-10/LeetCode/tree/master/0292-nim-game) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Sambhav10-10/LeetCode/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -381,6 +383,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Enumeration
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/Sambhav10-10/LeetCode/tree/master/0204-count-primes) |
 | [1291-sequential-digits](https://github.com/Sambhav10-10/LeetCode/tree/master/1291-sequential-digits) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/Sambhav10-10/LeetCode/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Sambhav10-10/LeetCode/tree/master/3483-unique-3-digit-even-numbers) |
@@ -390,6 +393,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/Sambhav10-10/LeetCode/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/Sambhav10-10/LeetCode/tree/master/0258-add-digits) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Sambhav10-10/LeetCode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/Sambhav10-10/LeetCode/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
@@ -610,4 +614,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/Sambhav10-10/LeetCode/tree/master/0455-assign-cookies) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Sambhav10-10/LeetCode/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Sambhav10-10/LeetCode/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Sambhav10-10/LeetCode/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
