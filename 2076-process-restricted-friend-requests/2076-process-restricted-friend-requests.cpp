@@ -37,7 +37,7 @@ public:
                 int y = find(r[1]);
 
                 if ((x == u && y == v) || (x == v && y == u)) {
-                    possible = 0;
+                    possible = false;
                     break;
                 }
             }
