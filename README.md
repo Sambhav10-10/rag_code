@@ -213,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0050-powx-n](https://github.com/Sambhav10-10/LeetCode/tree/master/0050-powx-n) |
 | [0204-count-primes](https://github.com/Sambhav10-10/LeetCode/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/Sambhav10-10/LeetCode/tree/master/0258-add-digits) |
 | [0292-nim-game](https://github.com/Sambhav10-10/LeetCode/tree/master/0292-nim-game) |
@@ -489,6 +490,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0025-reverse-nodes-in-k-group](https://github.com/Sambhav10-10/LeetCode/tree/master/0025-reverse-nodes-in-k-group) |
+| [0050-powx-n](https://github.com/Sambhav10-10/LeetCode/tree/master/0050-powx-n) |
 | [0486-predict-the-winner](https://github.com/Sambhav10-10/LeetCode/tree/master/0486-predict-the-winner) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Sambhav10-10/LeetCode/tree/master/3483-unique-3-digit-even-numbers) |
 ## Minimax
